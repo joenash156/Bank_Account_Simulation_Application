@@ -108,6 +108,9 @@ public class TestBankAccount {
       System.out.println();
       testCurrentAccountGetters(curAcc1);
 
+      System.out.println(); // Print a new line
+      System.out.println("Thank you for using our application!");
+
     }
 
     
